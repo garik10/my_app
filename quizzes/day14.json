@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է backup-ը Linux-ում:",
+        "options": [
+            "Հաշվարկային առաջադրանք",
+            "Տվյալների պահպանման և վերականգնման գործընթաց",
+            "Ֆայլերի կոմպրեսիա",
+            "Ցանցային կոնֆիգուրացիա"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել backup `tar`-ով:",
+        "options": [
+            "tar -cvf backup.tar /path",
+            "tar -xvf backup.tar",
+            "tar -tvf backup.tar",
+            "tar -dvf backup.tar"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս վերականգնել backup `tar`-ով:",
+        "options": [
+            "tar -cvf backup.tar",
+            "tar -xvf backup.tar",
+            "tar -tvf backup.tar",
+            "tar -dvf backup.tar"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս սեղմել backup-ը `gzip`-ով:",
+        "options": [
+            "gzip backup.tar",
+            "gunzip backup.tar.gz",
+            "tar -xvf backup.tar.gz",
+            "tar -cvf backup.tar.gz"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս բացել սեղմված backup-ը `gunzip`-ով:",
+        "options": [
+            "gzip backup.tar",
+            "gunzip backup.tar.gz",
+            "tar -xvf backup.tar.gz",
+            "tar -cvf backup.tar.gz"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է rsync-ը Linux-ում:",
+        "options": [
+            "Հաշվարկային գործիք",
+            "Ֆայլերի համաժամեցման և backup-ի գործիք",
+            "Ցանցային պրոտոկոլ",
+            "Package manager"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել backup `rsync`-ով:",
+        "options": [
+            "rsync -av source/ destination/",
+            "rsync -dv source/ destination/",
+            "rsync -xv source/ destination/",
+            "rsync -tv source/ destination/"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս կատարել հեռակա backup `rsync`-ով SSH-ով:",
+        "options": [
+            "rsync -av source/ user@remote:/destination/",
+            "rsync -dv source/ user@remote:/destination/",
+            "rsync -xv source/ user@remote:/destination/",
+            "rsync -tv source/ user@remote:/destination/"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է incremental backup-ը:",
+        "options": [
+            "Ամբողջական backup",
+            "Միայն փոփոխված ֆայլերի backup",
+            "Ֆայլերի կոմպրեսիա",
+            "Հաշվարկային առաջադրանք"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս կատարել incremental backup `rsync`-ով:",
+        "options": [
+            "rsync -av --delete source/ destination/",
+            "rsync -av --incremental source/ destination/",
+            "rsync -av --backup source/ destination/",
+            "rsync -av source/ destination/"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է `dd` հրամանը backup-ի համար:",
+        "options": [
+            "Հաշվարկային գործիք",
+            "Սկավառակի կամ բաժնի կրկնօրինակման գործիք",
+            "Ֆայլերի կոմպրեսիա",
+            "Ցանցային գործիք"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել սկավառակի կրկնօրինակ `dd`-ով:",
+        "options": [
+            "dd if=/dev/sda of=backup.img",
+            "dd if=backup.img of=/dev/sda",
+            "dd if=/dev/sda of=/dev/sdb",
+            "dd if=/dev/sda of=/etc/backup"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս վերականգնել backup `dd`-ով:",
+        "options": [
+            "dd if=/dev/sda of=backup.img",
+            "dd if=backup.img of=/dev/sda",
+            "dd if=/dev/sda of=/dev/sdb",
+            "dd if=/dev/sda of=/etc/backup"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է `/etc/cron.daily` backup-ի համար:",
+        "options": [
+            "Հաշվարկային առաջադրանքներ",
+            "Օրական backup սկրիպտների դիրեկտորիա",
+            "Լոգ ֆայլեր",
+            "Ֆայլերի պահոց"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել backup cron-ով:",
+        "options": [
+            "Ավելացնել սկրիպտ /etc/cron.daily/",
+            "Խմբագրել /etc/crontab",
+            "Ավելացնել սկրիպտ /var/log/",
+            "Ավելացնել սկրիպտ /etc/fstab"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել backup-ի ամբողջականությունը:",
+        "options": [
+            "md5sum backup.tar",
+            "cat backup.tar",
+            "tar -cvf backup.tar",
+            "rsync -av backup.tar"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս սեղմել backup-ը `bzip2`-ով:",
+        "options": [
+            "bzip2 backup.tar",
+            "bunzip2 backup.tar.bz2",
+            "tar -xvf backup.tar.bz2",
+            "tar -cvf backup.tar.bz2"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս բացել bzip2 սեղմված backup-ը:",
+        "options": [
+            "bzip2 backup.tar",
+            "bunzip2 backup.tar.bz2",
+            "tar -xvf backup.tar.bz2",
+            "tar -cvf backup.tar.bz2"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է snapshot backup-ը LVM-ում:",
+        "options": [
+            "Հաշվարկային առաջադրանք",
+            "Ժամանակավոր կրկնօրինակ logical volume-ի",
+            "Ֆայլերի կոմպրեսիա",
+            "Ցանցային գործիք"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել snapshot LVM-ում:",
+        "options": [
+            "lvcreate -s -L size -n snapname vgname/lvname",
+            "lvcreate -L size -n snapname",
+            "vgcreate -s snapname",
+            "pvcreate -s snapname"
+        ],
+        "correctAnswer": 0
+    }
+]

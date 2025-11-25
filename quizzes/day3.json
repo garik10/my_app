@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է նշանակում `read` թույլտվությունը Linux-ի ֆայլային համակարգում:",
+        "options": [
+            "Թույլ է տալիս ջնջել ֆայլը",
+            "Թույլ է տալիս գործարկել ֆայլը որպես ծրագիր",
+            "Թույլ է տալիս կարդալ ֆայլի պարունակությունը կամ դիրեկտորիայի բովանդակությունը",
+            "Թույլ է տալիս գրել ֆայլում"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս է `write` թույլտվությունը ազդում դիրեկտորիայի վրա:",
+        "options": [
+            "Թույլ է տալիս միայն կարդալ",
+            "Թույլ է տալիս ստեղծել/ջնջել ֆայլեր դիրեկտորիայում",
+            "Թույլ է տալիս գործարկել ծրագրեր",
+            "Ոչ մի ազդեցություն չունի"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է նշանակում `execute` թույլտվությունը ֆայլի համար:",
+        "options": [
+            "Թույլ է տալիս ջնջել ֆայլը",
+            "Թույլ է տալիս գործարկել ֆայլը որպես ծրագիր",
+            "Թույլ է տալիս կարդալ ֆայլը",
+            "Թույլ է տալիս գրել ֆայլում"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ո՞վ է `owner`-ը ֆայլային համակարգում:",
+        "options": [
+            "Համակարգի ադմինիստրատորը",
+            "Օգտատեր, ով ստեղծել է ֆայլը կամ դիրեկտորիան",
+            "Խումբ, որին պատկանում է ֆայլը",
+            "Բոլոր օգտատերերը"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս է `group` կատեգորիան օգտագործվում թույլտվություններում:",
+        "options": [
+            "Կիրառվում է միայն root օգտատիրոջը",
+            "Կիրառվում է բոլոր օգտատերերին",
+            "Կիրառվում է օգտատերերի խմբին, որոնց պատկանում է ֆայլը",
+            "Կիրառվում է միայն ֆայլի ստեղծողին"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է նշանակում `others` կատեգորիան թույլտվություններում:",
+        "options": [
+            "Root օգտատեր",
+            "Օգտատերերի խումբ",
+            "Ֆայլի սեփականատեր",
+            "Բոլոր օգտատերերը, բացի owner-ից և group-ից"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ինչպե՞ս օգտագործել `chmod` հրամանը թվային նոտացիայով:",
+        "options": [
+            "chmod u+rwx file",
+            "chmod o-x file",
+            "chmod g=r file",
+            "chmod 755 file"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ի՞նչ է նշանակում `chmod 644` թույլտվությունը:",
+        "options": [
+            "Owner: r-x, Group: r-x, Others: r-x",
+            "Owner: rw-, Group: r--, Others: r--",
+            "Owner: rwx, Group: rwx, Others: rwx",
+            "Owner: ---, Group: ---, Others: ---"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս փոխել ֆայլի սեփականատերը `chown` հրամանով:",
+        "options": [
+            "chmod user file",
+            "chown user file",
+            "chgrp user file",
+            "umask user file"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս փոխել ֆայլի խումբը `chgrp` հրամանով:",
+        "options": [
+            "chmod group file",
+            "umask group file",
+            "chgrp group file",
+            "chown group file"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս կիրառել ռեկուրսիվ թույլտվություններ դիրեկտորիայի վրա:",
+        "options": [
+            "chmod -r 755 dir",
+            "chown -r 755 dir",
+            "chgrp -R dir",
+            "chmod -R 755 dir"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ի՞նչ է `umask` և ինչպե՞ս է այն ազդում ֆայլերի վրա:",
+        "options": [
+            "Հեռացնում է ֆայլի թույլտվությունները",
+            "Ստեղծում է նոր խումբ",
+            "Սահմանում է default թույլտվություններ նոր ֆայլերի համար",
+            "Փոխում է ֆայլի սեփականատերը"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է նշանակում `drwxr-xr-x` `ls -l` ելքում:",
+        "options": [
+            "Ֆայլ՝ միայն կարդալու համար",
+            "Դիրեկտորիա՝ owner: rwx, group: r-x, others: r-x",
+            "Դիրեկտորիա՝ առանց մուտքի",
+            "Ֆայլ՝ լիարժեք մուտքով"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ավելացնել `execute` թույլտվություն սիմվոլիկ նոտացիայով:",
+        "options": [
+            "chmod g-w file",
+            "chmod u+r file",
+            "chmod +x file",
+            "chmod o=r file"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս փոխել owner-ը և group-ը միաժամանակ:",
+        "options": [
+            "chmod user:group file",
+            "umask user:group file",
+            "chown user:group file",
+            "chgrp user:group file"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է նշանակում `umask 022`:",
+        "options": [
+            "Նոր ֆայլեր՝ 777, դիրեկտորիաներ՝ 777",
+            "Ոչ մի թույլտվություն",
+            "Նոր ֆայլեր՝ 600, դիրեկտորիաներ՝ 700",
+            "Նոր ֆայլեր՝ 644, դիրեկտորիաներ՝ 755"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ինչպե՞ս վերլուծել `ls -l` ելքը:",
+        "options": [
+            "Միայն timestamp-ը",
+            "Միայն path-ը",
+            "Դիտել տիպը, թույլտվությունները, owner-ը, group-ը, չափը",
+            "Միայն ֆայլի անունը"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս սահմանել թույլտվություններ միայն owner-ի համար:",
+        "options": [
+            "chmod 644 file",
+            "chmod 777 file",
+            "chmod 755 file",
+            "chmod 700 file"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ի՞նչ է սիմվոլիկ նոտացիայի օրինակ `chmod`-ի համար:",
+        "options": [
+            "u+r, g-w, o=x",
+            "rwx",
+            "755",
+            "777"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել ֆայլի թույլտվությունները:",
+        "options": [
+            "chmod -l file",
+            "ls -l file",
+            "chown -l file",
+            "file -l file"
+        ],
+        "correctAnswer": 1
+    }
+]

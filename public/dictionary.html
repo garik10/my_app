@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary Trainer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📖%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <div class="container">
+        <h1>dictionary trainer</h1>
+        <button id="startBtn">start</button>
+        <button id="endBtn" style="display: none;">finish</button>
+        <div id="wordBox"></div>
+        <div id="translationBox"></div>
+        <button id="translateBtn" style="display: none;">translate</button>
+        <button id="nextBtn" style="display: none;">next word</button>
+        <div id="statsBox" style="margin-top: 20px;">
+            <div id="progressBar" style="display: none;">
+                <div class="progress-bar-fill"></div>
+            </div>
+            <div id="statsText" style="font-size: 18px; color: #333;"></div>
+            <div id="statsMessage" style="margin-top: 10px; font-weight: bold;"></div>
+        </div>
+        <a href="/hub.html">back to Hub</a>
+    </div>
+    <script src="dictionary.js"></script>
+</body>
+</html>

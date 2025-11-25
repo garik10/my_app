@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է firewall-ը Linux-ում:",
+        "options": [
+            "Ֆայլերի կառավարիչ",
+            "Ցանցային տրաֆիկի կառավարման գործիք",
+            "Պրոցեսների մոնիտոր",
+            "Package manager"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ո՞րն է Ubuntu-ի default firewall գործիքը:",
+        "options": [
+            "iptables",
+            "ufw",
+            "firewalld",
+            "nftables"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս միացնել UFW-ը Ubuntu-ում:",
+        "options": [
+            "ufw enable",
+            "ufw disable",
+            "ufw status",
+            "ufw start"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս թույլատրել SSH մուտքը UFW-ով:",
+        "options": [
+            "ufw allow ssh",
+            "ufw deny ssh",
+            "ufw status ssh",
+            "ufw delete ssh"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս արգելել պորտը UFW-ով:",
+        "options": [
+            "ufw allow port",
+            "ufw deny port",
+            "ufw status port",
+            "ufw delete port"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել UFW-ի կարգավիճակը:",
+        "options": [
+            "ufw enable",
+            "ufw status",
+            "ufw disable",
+            "ufw allow"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է iptables-ը Linux-ում:",
+        "options": [
+            "Ֆայլերի կառավարիչ",
+            "Ցանցային կանոնների կառավարման գործիք",
+            "Պրոցեսների մոնիտոր",
+            "Package manager"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ավելացնել կանոն iptables-ում:",
+        "options": [
+            "iptables -A INPUT -p tcp --dport 22 -j ACCEPT",
+            "iptables -D INPUT -p tcp",
+            "iptables -L INPUT",
+            "iptables -F INPUT"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ջնջել կանոն iptables-ում:",
+        "options": [
+            "iptables -A INPUT",
+            "iptables -D INPUT",
+            "iptables -L INPUT",
+            "iptables -F INPUT"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս դիտել iptables-ի կանոնները:",
+        "options": [
+            "iptables -A INPUT",
+            "iptables -L",
+            "iptables -D INPUT",
+            "iptables -F INPUT"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է INPUT chain-ը iptables-ում:",
+        "options": [
+            "Ելքային տրաֆիկ",
+            "Մուտքային տրաֆիկ",
+            "Forwarded տրաֆիկ",
+            "Ֆայլերի տրաֆիկ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է OUTPUT chain-ը iptables-ում:",
+        "options": [
+            "Մուտքային տրաֆիկ",
+            "Ելքային տրաֆիկ",
+            "Forwarded տրաֆիկ",
+            "Ֆայլերի տրաֆիկ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է FORWARD chain-ը iptables-ում:",
+        "options": [
+            "Մուտքային տրաֆիկ",
+            "Ելքային տրաֆիկ",
+            "Forwarded տրաֆիկ",
+            "Ֆայլերի տրաֆիկ"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս մաքրել բոլոր iptables կանոնները:",
+        "options": [
+            "iptables -A INPUT",
+            "iptables -L",
+            "iptables -F",
+            "iptables -D INPUT"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է nftables-ը համեմատած iptables-ի հետ:",
+        "options": [
+            "Հին firewall գործիք",
+            "Ավելի ժամանակակից firewall գործիք",
+            "Ֆայլերի կառավարիչ",
+            "Package manager"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս թույլատրել HTTP տրաֆիկը UFW-ով:",
+        "options": [
+            "ufw deny http",
+            "ufw allow http",
+            "ufw status http",
+            "ufw delete http"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս սահմանել default policy UFW-ում:",
+        "options": [
+            "ufw default allow",
+            "ufw default deny",
+            "Both ufw default allow and deny",
+            "ufw status default"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է logging-ը firewall-ում:",
+        "options": [
+            "Ֆայլերի կոմպրեսիա",
+            "Ցանցային տրաֆիկի գրանցում",
+            "Պրոցեսների մոնիտորինգ",
+            "Package management"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս միացնել logging-ը UFW-ում:",
+        "options": [
+            "ufw logging on",
+            "ufw allow log",
+            "ufw status log",
+            "ufw deny log"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս սահմանափակել IP հասցեից մուտքը UFW-ով:",
+        "options": [
+            "ufw allow from IP",
+            "ufw deny from IP",
+            "ufw status from IP",
+            "ufw delete from IP"
+        ],
+        "correctAnswer": 1
+    }
+]

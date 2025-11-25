@@ -1,0 +1,144 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .container {
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+  }
+  
+  h1 {
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  input, textarea {
+    width: 90%;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+  }
+  
+  input:focus, textarea:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 8px rgba(37, 117, 252, 0.5);
+    transform: translateY(-2px);
+  }
+  
+  button {
+    margin-top: 15px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background: #1b5edb;
+    transform: translateY(-2px);
+  }
+  
+  .logout-btn {
+    background: #ff4444;
+  }
+  
+  .logout-btn:hover {
+    background: #cc0000;
+  }
+  
+  #response {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  #wordBox {
+    font-size: 28px;
+    margin: 20px 0;
+    color: #333;
+    min-height: 40px;
+  }
+  
+  #translationBox {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #555;
+  }
+  
+  a {
+    display: block;
+    margin: 10px 0;
+    color: #2575fc;
+    text-decoration: none;
+    font-size: 18px;
+    transition: all 0.3s;
+  }
+  
+  a:hover {
+    color: #1b5edb;
+    transform: translateY(-2px);
+  }
+  
+  .hub-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f4ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 10px 0;
+    color: #2575fc;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+  
+  .hub-link:hover {
+    background: #e0e7ff;
+    color: #1b5edb;
+    transform: translateY(-2px);
+  }
+  
+  #msg {
+    color: #ff0000;
+    margin-top: 10px;
+  }
+  
+  #progressBar {
+    width: 100%;
+    height: 20px;
+    background: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+  }
+  
+  .progress-bar-fill {
+    height: 100%;
+    background: #333;
+    transition: width 0.5s ease-in-out;
+  }

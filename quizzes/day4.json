@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է root օգտատերը Linux-ում:",
+        "options": [
+            "Superuser՝ լիարժեք մուտքի իրավունքներով",
+            "Սովորական օգտատեր",
+            "Խմբի անդամ",
+            "Ֆայլի սեփականատեր"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է `sudo` հրամանը և ինչպե՞ս է այն աշխատում:",
+        "options": [
+            "Ջնջում է օգտատեր",
+            "Ստեղծում է նոր օգտատեր",
+            "Թույլ է տալիս օգտատերերին գործարկել հրամաններ root-ի իրավունքներով",
+            "Փոխում է խումբը"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել նոր օգտատեր `useradd` հրամանով:",
+        "options": [
+            "usermod username",
+            "userdel username",
+            "useradd username",
+            "groupadd username"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս փոփոխել օգտատիրոջ պարամետրերը `usermod`-ով:",
+        "options": [
+            "useradd -m username",
+            "usermod -aG group username",
+            "userdel -r username",
+            "groupadd username"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ջնջել օգտատեր `userdel` հրամանով:",
+        "options": [
+            "useradd username",
+            "usermod username",
+            "userdel -r username",
+            "groupdel username"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել նոր խումբ `groupadd` հրամանով:",
+        "options": [
+            "useradd groupname",
+            "usermod groupname",
+            "groupadd groupname",
+            "userdel groupname"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է պարունակում `/etc/passwd` ֆայլը:",
+        "options": [
+            "Գաղտնաբառեր",
+            "Խմբերի տվյալներ",
+            "Օգտատերերի տվյալներ (username, UID, home directory)",
+            "Թույլտվություններ"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է պարունակում `/etc/shadow` ֆայլը:",
+        "options": [
+            "Խմբերի տվյալներ",
+            "Գաղտնաբառերի hash-եր",
+            "Օգտատերերի տվյալներ",
+            "Թույլտվություններ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ավելացնել օգտատերին `sudo` խմբին:",
+        "options": [
+            "useradd sudo username",
+            "groupadd sudo username",
+            "usermod -aG sudo username",
+            "chmod sudo username"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է նշանակում user management Linux-ում:",
+        "options": [
+            "Ֆայլերի կառավարում",
+            "Պրոցեսների կառավարում",
+            "Օգտատերերի ստեղծում, փոփոխում, ջնջում",
+            "Ծրագրերի տեղադրում"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է UID-ը `/etc/passwd`-ում:",
+        "options": [
+            "Group ID",
+            "User ID",
+            "Process ID",
+            "File ID"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է root օգտատիրոջ UID-ը:",
+        "options": [
+            "1",
+            "0",
+            "1000",
+            "999"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս փոխել օգտատիրոջ գաղտնաբառը:",
+        "options": [
+            "useradd username",
+            "usermod username",
+            "groupadd username",
+            "passwd username"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ի՞նչ է պարունակում `/etc/group` ֆայլը:",
+        "options": [
+            "Գաղտնաբառեր",
+            "Թույլտվություններ",
+            "Խմբերի տվյալներ (group name, GID, members)",
+            "Օգտատերերի տվյալներ"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել ընթացիկ օգտատիրոջ անունը:",
+        "options": [
+            "Both whoami and id",
+            "id",
+            "whoami",
+            "None"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է անում `su` հրամանը:",
+        "options": [
+            "Ստեղծում է օգտատեր",
+            "Ավելացնում է խումբ",
+            "Փոխում է օգտատերը",
+            "Ջնջում է օգտատեր"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել օգտատեր home դիրեկտորիայով:",
+        "options": [
+            "usermod -m username",
+            "groupadd -m username",
+            "useradd -m username",
+            "useradd -d username"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է GID-ը `/etc/group`-ում:",
+        "options": [
+            "Process ID",
+            "Group ID",
+            "User ID",
+            "File ID"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ջնջել խումբ Linux-ում:",
+        "options": [
+            "usermod groupname",
+            "groupdel groupname",
+            "userdel groupname",
+            "chmod groupname"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է անում `visudo` հրամանը:",
+        "options": [
+            "Ստեղծում է օգտատեր",
+            "Խմբագրում է `/etc/sudoers` ֆայլը",
+            "Ջնջում է խումբ",
+            "Փոխում է գաղտնաբառ"
+        ],
+        "correctAnswer": 1
+    }
+]

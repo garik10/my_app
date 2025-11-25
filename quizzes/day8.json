@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է SSH-ը և ինչպե՞ս է այն աշխատում:",
+        "options": [
+            "Ֆայլերի փոխանակման պրոտոկոլ",
+            "Անվտանգ հեռակա մուտքի պրոտոկոլ",
+            "Ցանցային կոնֆիգուրացիայի գործիք",
+            "Պրոցեսների կառավարիչ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս միանալ հեռակա սերվերին SSH-ով:",
+        "options": [
+            "ssh user@hostname",
+            "telnet user@hostname",
+            "ftp user@hostname",
+            "ping user@hostname"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է SSH բանալին:",
+        "options": [
+            "Գաղտնաբառ",
+            "Կրիպտոգրաֆիկ բանալիների զույգ՝ անվտանգ մուտքի համար",
+            "IP հասցե",
+            "Ֆայլի անուն"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել SSH բանալիների զույգ:",
+        "options": [
+            "ssh-keygen",
+            "ssh-add",
+            "ssh-copy",
+            "ssh-gen"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս պատճենել public key-ը հեռակա սերվեր:",
+        "options": [
+            "ssh-copy-id user@hostname",
+            "ssh-keygen user@hostname",
+            "ssh-add user@hostname",
+            "scp user@hostname"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է `/etc/ssh/sshd_config` ֆայլը:",
+        "options": [
+            "SSH սերվերի կոնֆիգուրացիոն ֆայլ",
+            "Օգտատերերի տվյալներ",
+            "Գաղտնաբառերի ֆայլ",
+            "Պրոցեսների ցուցակ"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս փոխել SSH պորտը սերվերում:",
+        "options": [
+            "Խմբագրել /etc/ssh/sshd_config և վերագործարկել sshd",
+            "ping -p port",
+            "netstat -p port",
+            "ip addr port"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս վերագործարկել SSH ծառայությունը:",
+        "options": [
+            "systemctl restart sshd",
+            "systemctl stop sshd",
+            "systemctl start sshd",
+            "systemctl enable sshd"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է SCP-ն:",
+        "options": [
+            "Անվտանգ ֆայլերի փոխանցման պրոտոկոլ SSH-ի վրա",
+            "Ցանցային կոնֆիգուրացիայի գործիք",
+            "Պրոցեսների մոնիտոր",
+            "Package manager"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս փոխանցել ֆայլ SCP-ով:",
+        "options": [
+            "scp file user@hostname:/path",
+            "ssh file user@hostname",
+            "ftp file user@hostname",
+            "ping file user@hostname"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է SFTP-ն համեմատած FTP-ի հետ:",
+        "options": [
+            "SFTP-ն անվտանգ է SSH-ի վրա, FTP-ն՝ ոչ",
+            "SFTP-ն ավելի դանդաղ է",
+            "FTP-ն օգտագործվում է միայն DNS-ի համար",
+            "SFTP-ն միայն ֆայլերի կոմպրեսիայի համար"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս միանալ SFTP սերվերին:",
+        "options": [
+            "ftp user@hostname",
+            "sftp user@hostname",
+            "ssh user@hostname",
+            "telnet user@hostname"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է public key authentication-ը SSH-ում:",
+        "options": [
+            "Գաղտնաբառի փոխարեն օգտագործվում է կրիպտոգրաֆիկ բանալի",
+            "IP հասցեի ստուգում",
+            "Ֆայլի ստուգում",
+            "Պրոցեսի ստուգում"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս անջատել գաղտնաբառով մուտքը SSH-ում:",
+        "options": [
+            "Խմբագրել /etc/ssh/sshd_config, PasswordAuthentication no",
+            "systemctl disable sshd",
+            "ssh-keygen disable",
+            "scp disable"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է `~/.ssh/authorized_keys` ֆայլը:",
+        "options": [
+            "Պրոցեսների ցուցակ",
+            "Պարունակում է public keys հեռակա մուտքի համար",
+            "Գաղտնաբառերի ֆայլ",
+            "Կոնֆիգուրացիոն ֆայլ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել SSH սերվերի կարգավիճակը:",
+        "options": [
+            "systemctl status sshd",
+            "netstat sshd",
+            "ping sshd",
+            "ip addr sshd"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է SSH tunneling-ը:",
+        "options": [
+            "Անվտանգ փոխանցում հեռակա սերվերով",
+            "Ֆայլերի կոմպրեսիա",
+            "Պրոցեսների մոնիտորինգ",
+            "Ցանցի կոնֆիգուրացիա"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել SSH tunnel:",
+        "options": [
+            "ssh -L local_port:remote_host:remote_port user@hostname",
+            "scp -L local_port",
+            "sftp -L local_port",
+            "ftp -L local_port"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է `ssh-agent`-ը:",
+        "options": [
+            "Ֆայլերի կառավարիչ",
+            "Կառավարում է SSH բանալիները",
+            "Պրոցեսների մոնիտոր",
+            "Ցանցային գործիք"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ավելացնել SSH բանալի `ssh-agent`-ին:",
+        "options": [
+            "ssh-add key_file",
+            "ssh-keygen key_file",
+            "ssh-copy-id key_file",
+            "scp key_file"
+        ],
+        "correctAnswer": 0
+    }
+]

@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է Linux kernel-ը և որո՞նք են նրա հիմնական գործառույթները:",
+        "options": [
+            "Հրամանների միջերես օգտատերերի համար",
+            "Ֆայլային համակարգի կառուցվածք",
+            "Օպերացիոն համակարգի կորիզը, կառավարում է սարքաշարը, պրոցեսները և հիշողությունը",
+            "Գրաֆիկական միջավայր"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս է Linux-ի open source փիլիսոփայությունը տարբերվում սեփականաշնորհ ծրագրերից:",
+        "options": [
+            "Միայն սերվերների համար",
+            "Ազատ մուտք կոդին, փոփոխման և տարածման հնարավորություն",
+            "Փակ կոդով ծրագրեր",
+            "Վճարովի միայն"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ո՞ր Linux distribution-ն է օգտագործում APT փաթեթների կառավարիչը:",
+        "options": [
+            "Arch Linux",
+            "CentOS",
+            "Fedora",
+            "Ubuntu"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ի՞նչ է ISO image-ը և ինչպե՞ս է այն օգտագործվում Linux-ի տեղադրման ժամանակ:",
+        "options": [
+            "Հաշվետվություն համակարգի մասին",
+            "Օպերացիոն համակարգի սեղմված պատճեն՝ bootable media ստեղծելու համար",
+            "Տեքստային ֆայլ կոնֆիգուրացիայի համար",
+            "Ծրագրային փաթեթ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս է VirtualBox-ը տարբերվում UTM-ից MacBook-ի վրա virtual machine-ի կարգավորման համար:",
+        "options": [
+            "VirtualBox-ը աջակցում է x86, UTM-ը՝ ARM և x86",
+            "Երկուսն էլ նույնն են",
+            "VirtualBox-ը միայն Windows-ի համար է",
+            "UTM-ը աշխատում է միայն Linux-ի հետ"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է hypervisor-ը, և ո՞րն է Type-1 hypervisor-ի օրինակ:",
+        "options": [
+            "Ֆայլային համակարգ, օրինակ՝ ext4",
+            "Shell-ի տեսակ, օրինակ՝ Bash",
+            "Kernel-ի մաս, օրինակ՝ Ubuntu",
+            "Վիրտուալ մեքենաների կառավարիչ, օրինակ՝ VMware ESXi"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ինչպե՞ս կարող է օգտատերը մուտք գործել Ubuntu Server առաջին անգամ VirtualBox-ում:",
+        "options": [
+            "Միայն SSH-ով",
+            "Ստեղծելով օգտատեր տեղադրման ժամանակ",
+            "Առանց մուտքի",
+            "Մուտքագրելով default root password"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է shell-ը Linux-ում, և ո՞րն է Bash-ի առավելությունը:",
+        "options": [
+            "Ֆայլերի կառավարիչ, Bash-ը՝ նոր տարբերակ",
+            "Հրամանների միջերես, Bash-ը՝ կանխորին և լայնորեն աջակցվող",
+            "Գրաֆիկական միջավայր, Bash-ը՝ GUI",
+            "Վիրտուալ մեքենա, Bash-ը՝ ավելի արագ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս է Debian-ը տարբերվում CentOS-ից package management-ի առումով:",
+        "options": [
+            "Debian-ը օգտագործում է APT, CentOS-ը՝ YUM/DNF",
+            "Երկուսն էլ օգտագործում են Pacman",
+            "Debian-ը օգտագործում է YUM, CentOS-ը՝ APT",
+            "Չունեն package manager"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է անհրաժեշտ Ubuntu Desktop ISO-ի ներբեռնման համար VirtualBox-ում տեղադրելու համար:",
+        "options": [
+            "Վավեր URL և checksum ստուգում",
+            "Սերվերի հաշիվ",
+            "Գրաֆիկական խմբագրիչ",
+            "Միայն ISO ֆայլ"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս կարգավորել VirtualBox-ում RAM-ը VM-ի համար:",
+        "options": [
+            "Network -> Adapter",
+            "Display -> Resolution",
+            "Settings -> System -> Memory",
+            "Storage -> ISO"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ո՞րն է Linux-ի առավելություններից մեկը սերվերային միջավայրում:",
+        "options": [
+            "Հեշտ խաղեր",
+            "Փակ կոդ",
+            "Միայն գրաֆիկական ինտերֆեյս",
+            "Կայունություն և անվտանգություն"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ի՞նչ է distro-ն Linux-ի համատեքստում:",
+        "options": [
+            "Kernel-ի և ծրագրերի հավաքածու",
+            "Hardware",
+            "Միայն shell",
+            "Միայն kernel"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել, որ Ubuntu ISO-ն ճիշտ է ներբեռնվել:",
+        "options": [
+            "Հաշվել MD5 կամ SHA256 checksum",
+            "Բացել ֆայլը",
+            "Սկանավորել վիրուսների համար",
+            "Տեղադրել անմիջապես"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ո՞րն է Linux-ի պատմության կարևոր իրադարձություն:",
+        "options": [
+            "Android-ի ստեղծում",
+            "macOS-ի ստեղծում",
+            "Linus Torvalds-ի կողմից kernel-ի ստեղծումը 1991-ին",
+            "Windows-ի թողարկում"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է Type-2 hypervisor-ը, և ո՞րն է օրինակը:",
+        "options": [
+            "Cloud-ի վրա, օրինակ՝ AWS",
+            "Հաշվարկիչի վրա աշխատող, օրինակ՝ VirtualBox",
+            "Shell-ի վրա, օրինակ՝ Bash",
+            "Սարքաշարի վրա, օրինակ՝ ESXi"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս կարգավորել CPU-ն VirtualBox-ում VM-ի համար:",
+        "options": [
+            "Settings -> System -> Processor",
+            "Network -> Advanced",
+            "Display -> Screen",
+            "Storage -> Disk"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է անհրաժեշտ Ubuntu Server-ի առաջին մուտքի համար:",
+        "options": [
+            "Default root password",
+            "Միայն SSH մուտք",
+            "Օգտատեր և գաղտնաբառ տեղադրման ժամանակ",
+            "Չի պահանջվում մուտք"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է GNU/Linux-ի դերը օպերացիոն համակարգում:",
+        "options": [
+            "Միայն kernel",
+            "Գրաֆիկական միջավայր",
+            "Kernel և օգտատիրոջ ծրագրեր",
+            "Միայն shell"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս է Ubuntu-ի տեղադրումը VirtualBox-ում ազդում MacBook-ի սարքաշարի վրա:",
+        "options": [
+            "Ոչ մի ազդեցություն, քանի որ VM-ն վիրտուալ է",
+            "Հեռացնում է macOS-ը",
+            "Փոխում է MacBook-ի kernel-ը",
+            "Պահանջում է ֆիզիկական սկավառակ"
+        ],
+        "correctAnswer": 0
+    }
+]

@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է պրոցեսը Linux-ում:",
+        "options": [
+            "Ֆայլ",
+            "Գործարկվող ծրագիր",
+            "Օգտատեր",
+            "Խումբ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է PID-ը պրոցեսի համար:",
+        "options": [
+            "User ID",
+            "Process ID",
+            "Group ID",
+            "File ID"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է PPID-ը Linux-ում:",
+        "options": [
+            "Child Process ID",
+            "Parent Process ID",
+            "Main Process ID",
+            "System ID"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ո՞ր հրամանը ցուցադրում է ընթացիկ պրոցեսները:",
+        "options": [
+            "ps",
+            "top",
+            "htop",
+            "All of the above"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ինչպե՞ս է `top` հրամանը տարբերվում `ps`-ից:",
+        "options": [
+            "top-ը ցուցադրում է պրոցեսները իրական ժամանակում",
+            "top-ը ջնջում է պրոցեսները",
+            "ps-ը ցուցադրում է միայն ֆայլեր",
+            "ps-ը ավելի դանդաղ է"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս օգտագործել `kill` հրամանը պրոցեսը դադարեցնելու համար:",
+        "options": [
+            "ps kill PID",
+            "kill PID",
+            "top kill PID",
+            "kill -r PID"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է background պրոցեսը:",
+        "options": [
+            "Ավտոմատ կերպով ջնջվում է",
+            "Աշխատում է առանց տերմինալի կապի",
+            "Աշխատում է տերմինալում",
+            "Միայն root-ի համար"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս գործարկել պրոցեսը background-ում:",
+        "options": [
+            "command >",
+            "command &",
+            "command -b",
+            "command |"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է systemd-ը Linux-ում:",
+        "options": [
+            "Ֆայլային համակարգ",
+            "Init համակարգ՝ ծառայությունների կառավարման համար",
+            "Պրոցեսների մոնիտոր",
+            "Օգտատերերի կառավարիչ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս գործարկել ծառայություն `systemctl`-ով:",
+        "options": [
+            "systemctl stop service",
+            "systemctl start service",
+            "systemctl restart service",
+            "systemctl disable service"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս դադարեցնել ծառայություն `systemctl`-ով:",
+        "options": [
+            "systemctl start service",
+            "systemctl enable service",
+            "systemctl stop service",
+            "systemctl restart service"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս վերագործարկել ծառայություն `systemctl`-ով:",
+        "options": [
+            "systemctl start service",
+            "systemctl restart service",
+            "systemctl stop service",
+            "systemctl enable service"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս միացնել ծառայությունը boot-ի ժամանակ:",
+        "options": [
+            "systemctl disable service",
+            "systemctl enable service",
+            "systemctl start service",
+            "systemctl stop service"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է daemon-ը Linux-ում:",
+        "options": [
+            "Foreground պրոցես",
+            "Background ծառայություն",
+            "Օգտատեր",
+            "Ֆայլ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել ծառայության կարգավիճակը:",
+        "options": [
+            "systemctl start service",
+            "ps status service",
+            "systemctl status service",
+            "top status service"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է `htop` հրամանը համեմատած `top`-ի հետ:",
+        "options": [
+            "Միայն root-ի համար",
+            "Ավելի դանդաղ է",
+            "Ավելի ինտերակտիվ և գունավոր ինտերֆեյս",
+            "Միայն ֆայլերի դիտում"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս սպանել պրոցեսը `kill -9` հրամանով:",
+        "options": [
+            "Վերագործարկում է պրոցեսը",
+            "Հարկադրաբար դադարեցնում է պրոցեսը",
+            "Սովորական դադարեցում",
+            "Տեղափոխում է background"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս դիտել պրոցեսների ծառը:",
+        "options": [
+            "top tree",
+            "Both pstree and ps -ef",
+            "ps -ef",
+            "pstree"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է `jobs` հրամանը:",
+        "options": [
+            "Ցուցադրում է ֆայլերը",
+            "Ցուցադրում է background պրոցեսները տերմինալում",
+            "Ստեղծում է նոր պրոցես",
+            "Ջնջում է պրոցես"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս վերադարձնել background պրոցեսը foreground:",
+        "options": [
+            "jobs",
+            "kill",
+            "fg",
+            "bg"
+        ],
+        "correctAnswer": 2
+    }
+]

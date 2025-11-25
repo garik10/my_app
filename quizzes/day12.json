@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է bash scripting-ը Linux-ում:",
+        "options": [
+            "Հաշվարկային առաջադրանքների պլանավորում",
+            "Հրամանների ավտոմատացում Bash shell-ում",
+            "Ֆայլերի կոմպրեսիա",
+            "Ցանցային կոնֆիգուրացիա"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել bash սկրիպտ:",
+        "options": [
+            "Գրել կոդը և պահպանել .sh ընդլայնմամբ",
+            "Գրել կոդը .txt ընդլայնմամբ",
+            "Գրել կոդը /etc/bash",
+            "Գրել կոդը /var/script"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է shebang-ը bash սկրիպտում:",
+        "options": [
+            "Ֆայլի անուն",
+            "#!/bin/bash գիծը սկրիպտի սկզբում",
+            "Հրամանի ավարտ",
+            "Մեկնաբանություն"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս գործարկել bash սկրիպտ:",
+        "options": [
+            "./script.sh",
+            "cat script.sh",
+            "less script.sh",
+            "nano script.sh"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս սահմանել փոփոխական bash սկրիպտում:",
+        "options": [
+            "var=value",
+            "set var=value",
+            "export var=value",
+            "Both var=value and export var=value"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ինչպե՞ս օգտագործել փոփոխական bash սկրիպտում:",
+        "options": [
+            "$var",
+            "var",
+            "@var",
+            "#var"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է `if` հայտարարությունը bash-ում:",
+        "options": [
+            "Պայմանական կառուցվածք",
+            "Հաշվարկային ֆունկցիա",
+            "Ֆայլերի կառավարիչ",
+            "Ցանցային գործիք"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս գրել `if` հայտարարություն bash սկրիպտում:",
+        "options": [
+            "if [ condition ]; then ... fi",
+            "if ( condition ) { ... }",
+            "if condition { ... }",
+            "if condition then ... end"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս օգտագործել `for` ցիկլը bash-ում:",
+        "options": [
+            "for var in list; do ... done",
+            "for var in list { ... }",
+            "for var (list) { ... }",
+            "for var do ... end"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս օգտագործել `while` ցիկլը bash-ում:",
+        "options": [
+            "while [ condition ]; do ... done",
+            "while ( condition ) { ... }",
+            "while condition { ... }",
+            "while condition do ... end"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է `case` հայտարարությունը bash-ում:",
+        "options": [
+            "Ֆայլերի կառավարիչ",
+            "Բազմակի պայմանների ստուգում",
+            "Հաշվարկային ֆունկցիա",
+            "Ցանցային գործիք"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստանալ սկրիպտի արգումենտները:",
+        "options": [
+            "$1, $2, ...",
+            "@1, @2, ...",
+            "#1, #2, ...",
+            "var1, var2, ..."
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել ֆայլի գոյությունը bash-ում:",
+        "options": [
+            "[ -f file ]",
+            "[ -d file ]",
+            "[ -x file ]",
+            "[ -r file ]"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել դիրեկտորիայի գոյությունը bash-ում:",
+        "options": [
+            "[ -f file ]",
+            "[ -d file ]",
+            "[ -x file ]",
+            "[ -r file ]"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս վերահաշվարկել ելքը ֆայլ bash սկրիպտում:",
+        "options": [
+            "command > file",
+            "command < file",
+            "command | file",
+            "command >> file"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ավելացնել ելքը ֆայլի վերջում:",
+        "options": [
+            "command > file",
+            "command < file",
+            "command | file",
+            "command >> file"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ի՞նչ է `exit` հրամանը bash սկրիպտում:",
+        "options": [
+            "Ավարտում է սկրիպտը",
+            "Սկսում է սկրիպտը",
+            "Հաշվարկում է արգումենտները",
+            "Ստեղծում է ֆայլ"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստանալ վերջին հրամանի exit code-ը:",
+        "options": [
+            "$?",
+            "$!",
+            "$#",
+            "$@"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս օգտագործել ֆունկցիա bash սկրիպտում:",
+        "options": [
+            "function name() { ... }",
+            "func name { ... }",
+            "def name() { ... }",
+            "name() => { ... }"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս անվանել սկրիպտի ելքը pipe-ով:",
+        "options": [
+            "command1 | command2",
+            "command1 > command2",
+            "command1 < command2",
+            "command1 >> command2"
+        ],
+        "correctAnswer": 0
+    }
+]

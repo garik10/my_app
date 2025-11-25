@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Դասընթաց</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: #fff;
+        }
+        h1 {
+            text-align: center;
+            color: #ffffff;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        .course-plan {
+            margin-top: 30px;
+        }
+        .day-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .day-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            padding: 20px;
+            width: 280px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .day-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+        }
+        .day-card h3 {
+            color: #2c3e50;
+            margin-top: 0;
+            font-size: 1.2em;
+        }
+        .day-card p {
+            margin: 10px 0;
+            line-height: 1.6;
+            color: #333;
+            font-size: 0.95em;
+        }
+        .day-card a {
+            color: #2575fc;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .day-card a:hover {
+            text-decoration: underline;
+            color: #6a11cb;
+        }
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 30px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Linux Դասընթաց</h1>
+    <div class="course-plan">
+        <h2>Դասընթացի Պլան - 14 Օր</h2>
+        <div class="day-container">
+            <div class="day-card">
+                <h3>Օր 1: Ներածություն Linux-ի աշխարհ և Virtual Machine-ի տեղադրում</h3>
+                <p><strong>Տեսություն:</strong> Ինչ է Linux-ը? Պատմություն, Kernel, Shell, Distributions (Ubuntu, CentOS, Debian): Ինչու՞ Linux: Open Source փիլիսոփայություն:</p>
+                <p><strong>Գործնական:</strong> Ubuntu Server/Desktop ISO image-ի ներբեռնում: VirtualBox/UTM virtual machine-ի տեղադրում և կոնֆիգուրացում MacBook-ի վրա: Առաջին մուտքը համակարգ:</p>
+                <p><strong>Տերմիններ:</strong> Kernel, Shell (Bash), Distribution (Distro), ISO Image, Virtual Machine (VM), Hypervisor</p>
+                <a href="quiz.html?day=1">Անցնել Օր 1-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 2: Ֆայլային համակարգ և Հիմնական Հրամաններ</h3>
+                <p><strong>Տեսություն:</strong> Linux ֆայլային համակարգի կառուցվածք (/, /home, /etc, /var, /bin): Absolute vs. Relative Paths:</p>
+                <p><strong>Գործնական:</strong> Հիմնական հրամանների յուրացում: pwd, ls, cd, mkdir, touch, cp, mv, rm, cat, less, nano տեքստային խմբագրիչ:</p>
+                <p><strong>Տերմիններ:</strong> Filesystem Hierarchy Standard (FHS), Directory, Path, Command-Line Interface (CLI)</p>
+                <a href="quiz.html?day=2">Անցնել Օր 2-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 3: Ֆայլերի Թույլատրություններ և Դրանց Կառավարում</h3>
+                <p><strong>Տեսություն:</strong> Ֆայլային թույլատրությունների հայեցակարգ (read, write, execute): Owner, Group, Others: chmod, chown, chgrp հրամանների մանրամասն բացատրություն (թվային և սիմվոլիկ նոտացիա):</p>
+                <p><strong>Գործնական:</strong> Թույլատրությունների փոփոխություն գործնական վարժությունների միջոցով: ls -l output-ի վերլուծություն:</p>
+                <p><strong>Տերմիններ:</strong> Permissions, Owner, Group, chmod, chown, umask</p>
+                <a href="quiz.html?day=3">Անցնել Օր 3-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 4: Օգտատերեր և Խմբեր. Համակարգի Վարչարարում</h3>
+                <p><strong>Տեսություն:</strong> Root (Superuser) օգտատերը: sudo մեխանիզմը: Օգտատերերի և խմբերի ստեղծում/ջնջում (useradd, usermod, userdel, groupadd):</p>
+                <p><strong>Գործնական:</strong> Նոր օգտատերի ստեղծում, sudo խմբին ավելացնել: /etc/passwd և /etc/shadow ֆայլերի կառուցվածքի ուսումնասիրություն:</p>
+                <p><strong>Տերմիններ:</strong> Root, sudo, User Management, /etc/passwd, /etc/shadow</p>
+                <a href="quiz.html?day=4">Անցնել Օր 4-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 5: Պրոցեսների Կառավարում և Ծառայություններ (Services)</h3>
+                <p><strong>Տեսություն:</strong> Ինչ է process-ը? PID, PPID: ps, top, htop, kill հրամաններ: Background և Foreground պրոցեսներ: Systemd init system և ծառայությունների կառավարում (systemctl):</p>
+                <p><strong>Գործնական:</strong> Պրոցեսների մոնիտորինգ top-ով: Ծառայությունների (ssh, apache2) start, stop, restart, enable:</p>
+                <p><strong>Տերմիններ:</strong> Process, PID, Systemd, Daemon, Service, systemctl</p>
+                <a href="quiz.html?day=5">Անցնել Օր 5-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 6: Ծրագրերի Տեղադրում և Պակեթների Կառավարում</h3>
+                <p><strong>Տեսություն:</strong> Պակեթների կառավարման համակարգեր (APT for Debian/Ubuntu, YUM/DNF for RedHat/CentOS): Repository-ների հայեցակարգ:</p>
+                <p><strong>Գործնական:</strong> apt update, apt upgrade, apt install [package_name], apt remove [package_name]: curl կամ wget-ի տեղադրում:</p>
+                <p><strong>Տերմիններ:</strong> Package Manager, APT, Repository, Dependencies</p>
+                <a href="quiz.html?day=6">Անցնել Օր 6-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 7: Ցանցի Հիմունքներ. TCP/IP Մոդել և Հիմնական Գործիքներ</h3>
+                <p><strong>Տեսություն:</strong> TCP/IP մոդելի շերտեր: IP Address (IPv4), Subnet Mask, Gateway, DNS: LAN vs WAN:</p>
+                <p><strong>Գործնական:</strong> ifconfig/ip addr հրամաններով ցանցի կոնֆիգուրացիայի դիտում: ping և traceroute հրամանների օգտագործում:</p>
+                <p><strong>Տերմիններ:</strong> TCP/IP Model, IP Address, Subnet Mask, Gateway, DNS, ping</p>
+                <a href="quiz.html?day=7">Անցնել Օր 7-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 8: Ընդլայնված Ցանցային Կոնֆիգուրացիա և Վերազինում</h3>
+                <p><strong>Տեսություն:</strong> Netplan (Ubuntu) կամ NetworkManager կոնֆիգուրացիա: Static vs. Dynamic (DHCP) IP հասցեներ: Network Interface-ների տեսակները:</p>
+                <p><strong>Գործնական:</strong> YAML կոնֆիգուրացիոն ֆայլի միջոցով static IP հասցեի կոնֆիգուրացիա: systemctl restart networking:</p>
+                <p><strong>Տերմիններ:</strong> Netplan, Static IP, DHCP, YAML</p>
+                <a href="quiz.html?day=8">Անցնել Օր 8-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 9: Հեռակա Մուտք. SSH (Secure Shell)</h3>
+                <p><strong>Տեսություն:</strong> SSH պրոտոկոլի նկարագրություն և անվտանգություն: Client-Server արխիտեկտուրա: Password Authentication vs. Key-Based Authentication:</p>
+                <p><strong>Գործնական:</strong> openssh-server-ի տեղադրում և կոնֆիգուրացիա VM-ում: MacBook-ի Terminal-ից VM-ին SSH կապի հաստատում: SSH key pair-ի (ssh-keygen) ստեղծում և օգտագործում:</p>
+                <p><strong>Տերմիններ:</strong> SSH, Client-Server, Encryption, ssh-keygen, ~/.ssh/authorized_keys</p>
+                <a href="quiz.html?day=9">Անցնել Օր 9-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 10: Ցանցային Անվտանգություն և Firewall (UFW)</h3>
+                <p><strong>Տեսություն:</strong> Firewall-ի հայեցակարգ և անհրաժեշտություն: Uncomplicated Firewall (UFW)-ի նկարագրություն: Ports և Services:</p>
+                <p><strong>Գործնական:</strong> UFW-ի enable, disable: Կանոնների ավելացում (allow, deny) SSH (port 22) և HTTP (port 80) ծառայությունների համար: ufw status-ի ստուգում:</p>
+                <p><strong>Տերմիններ:</strong> Firewall, UFW, Port, Allow/Deny Rule</p>
+                <a href="quiz.html?day=10">Անցնել Օր 10-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 11: Դոմենային Անունների Համակարգ (DNS) և Ցանցային Դիագնոստիկա</h3>
+                <p><strong>Տեսություն:</strong> Ինչպես է աշխատում DNS-ը: DNS Records (A, AAAA, CNAME, MX): Resolver (/etc/resolv.conf):</p>
+                <p><strong>Գործնական:</strong> dig և nslookup գործիքների օգտագործում դոմենների լուծման համար: netstat կամ ss հրամաններով բաց port-երի և կապերի դիտում:</p>
+                <p><strong>Տերմիններ:</strong> DNS, Domain Name, Resolver, dig, nslookup, netstat</p>
+                <a href="quiz.html?day=11">Անցնել Օր 11-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 12: Ժամանակի Սինխրոնիզացիա (NTP) և Լոգ ֆայլերի Կառավարում</h3>
+                <p><strong>Տեսություն:</strong> NTP (Network Time Protocol)-ի կարևորությունը: System Logging (syslog)-ի հայեցակարգ: /var/log դիրեկտորիայի կառուցվածք:</p>
+                <p><strong>Գործնական:</strong> timedatectl հրամանով համակարգի ժամանակի և NTP կարգավորումների դիտում/փոփոխություն: journalctl (systemd) և /var/log/syslog ֆայլի միջոցով լոգերի դիտում և ֆիլտրում:</p>
+                <p><strong>Տերմիններ:</strong> NTP, Syslog, Log Files, journalctl</p>
+                <a href="quiz.html?day=12">Անցնել Օր 12-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 13: Խորը FTP, SCP և Ֆայլերի Փոխանցման Պրոտոկոլներ</h3>
+                <p><strong>Տեսություն:</strong> FTP (File Transfer Protocol) vs. SFTP (SSH File Transfer Protocol) vs. SCP (Secure Copy): Անվտանգության տարբերություններ:</p>
+                <p><strong>Գործնական:</strong> scp հրամանի օգտագործում ֆայլերը MacBook-ի և Linux VM-ի միջև ապահով կերպով փոխանցելու համար: sftp հրամանների հիմնական հավաքածու:</p>
+                <p><strong>Տերմիններ:</strong> FTP, SFTP, SCP, File Transfer</p>
+                <a href="quiz.html?day=13">Անցնել Օր 13-ի Հարցաշարին</a>
+            </div>
+            <div class="day-card">
+                <h3>Օր 14: Ամփոփում և Վերջնական Նախագիծ</h3>
+                <p><strong>Տեսություն:</strong> Բոլոր ուսումնասիրված թեմաների կրկնություն և համադրում:</p>
+                <p><strong>Գործնական:</strong> Վերջնական Նախագիծ: Լամպային սերվերի տեղադրում և կոնֆիգուրացիա: Քայլ առ քայլ հրահանգ՝ Apache2 (HTTP server) տեղադրում, Firewall-ի կարգավորում port 80-ի համար, պարզ index.html էջի ստեղծում, սերվերի թեստավորում MacBook-ի browser-ից VM-ի IP-ի միջոցով:</p>
+                <p><strong>Տերմիններ:</strong> Apache, Web Server, HTTP</p>
+                <a href="quiz.html?day=14">Անցնել Օր 14-ի Հարցաշարին</a>
+            </div>
+        </div>
+    </div>
+    <a href="hub.html" class="back-link">Վերադառնալ Hub</a>
+</body>
+</html>

@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է package manager-ը Linux-ում:",
+        "options": [
+            "Ֆայլերի կառավարիչ",
+            "Ծրագրերի տեղադրման և կառավարման գործիք",
+            "Օգտատերերի կառավարիչ",
+            "Պրոցեսների կառավարիչ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ո՞րն է Ubuntu-ի package manager-ը:",
+        "options": [
+            "YUM",
+            "APT",
+            "DNF",
+            "Pacman"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է repository-ը package management-ի համատեքստում:",
+        "options": [
+            "Ֆայլերի պահոց",
+            "Օգտատերերի տվյալներ",
+            "Ծրագրերի տեղադրման աղբյուր",
+            "Պրոցեսների ցուցակ"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս է `apt update` հրամանը աշխատում:",
+        "options": [
+            "Տեղադրում է նոր ծրագրեր",
+            "Թարմացնում է repository-ների ցուցակը",
+            "Հեռացնում է ծրագրեր",
+            "Թարմացնում է համակարգը"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է անում `apt upgrade` հրամանը:",
+        "options": [
+            "Հեռացնում է փաթեթները",
+            "Թարմացնում է տեղադրված փաթեթները",
+            "Ստեղծում է նոր repository",
+            "Ստուգում է ֆայլերը"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս տեղադրել փաթեթ `apt`-ով:",
+        "options": [
+            "apt remove package",
+            "apt install package",
+            "apt update package",
+            "apt upgrade package"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս հեռացնել փաթեթ `apt`-ով:",
+        "options": [
+            "apt install package",
+            "apt remove package",
+            "apt update package",
+            "apt upgrade package"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է `apt autoremove` հրամանը:",
+        "options": [
+            "Հեռացնում է չօգտագործվող կախվածությունները",
+            "Թարմացնում է փաթեթները",
+            "Տեղադրում է փաթեթներ",
+            "Ստեղծում է repository"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս փնտրել փաթեթ `apt`-ով:",
+        "options": [
+            "apt install package",
+            "apt remove package",
+            "apt search package",
+            "apt update package"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է dependency փաթեթների համատեքստում:",
+        "options": [
+            "Ֆայլերի ցուցակ",
+            "Այլ ծրագրեր, որոնք պահանջվում են փաթեթի աշխատանքի համար",
+            "Օգտատերերի խումբ",
+            "Պրոցեսների ID"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս տեղադրել `curl` Ubuntu-ում:",
+        "options": [
+            "yum install curl",
+            "apt install curl",
+            "dnf install curl",
+            "pacman install curl"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս տեղադրել `wget` CentOS-ում:",
+        "options": [
+            "apt install wget",
+            "yum install wget",
+            "pacman install wget",
+            "dnf install wget"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է `apt-cache show` հրամանը:",
+        "options": [
+            "Հեռացնում է փաթեթ",
+            "Ցուցադրում է փաթեթի մանրամասները",
+            "Տեղադրում է փաթեթ",
+            "Թարմացնում է repository"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել տեղադրված փաթեթները:",
+        "options": [
+            "apt search installed",
+            "apt list --installed",
+            "apt install list",
+            "apt remove list"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է `dpkg` հրամանը Ubuntu-ում:",
+        "options": [
+            "Repository-ի կառավարիչ",
+            "Փաթեթների կառավարիչ .deb ֆայլերի համար",
+            "Ֆայլերի կոմպրեսիայի գործիք",
+            "Պրոցեսների մոնիտոր"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս տեղադրել .deb ֆայլ `dpkg`-ով:",
+        "options": [
+            "dpkg -r package.deb",
+            "dpkg -i package.deb",
+            "dpkg -l package.deb",
+            "dpkg -u package.deb"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է `yum` CentOS-ում:",
+        "options": [
+            "File manager",
+            "Package manager",
+            "User manager",
+            "Process manager"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ավելացնել նոր repository Ubuntu-ում:",
+        "options": [
+            "apt add repository",
+            "yum add repository",
+            "dnf add repository",
+            "Խմբագրել /etc/apt/sources.list"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ի՞նչ է `apt purge` հրամանը:",
+        "options": [
+            "Հեռացնում է միայն փաթեթը",
+            "Թարմացնում է փաթեթը",
+            "Հեռացնում է փաթեթը և կոնֆիգուրացիոն ֆայլերը",
+            "Տեղադրում է փաթեթը"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել փաթեթի կախվածությունները:",
+        "options": [
+            "apt install package",
+            "apt depends package",
+            "apt remove package",
+            "apt update package"
+        ],
+        "correctAnswer": 1
+    }
+]

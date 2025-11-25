@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է disk partitioning-ը Linux-ում:",
+        "options": [
+            "Ֆայլերի կոմպրեսիա",
+            "Սկավառակի բաժանումը տրամաբանական բաժինների",
+            "Ցանցային կոնֆիգուրացիա",
+            "Պրոցեսների կառավարում"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել սկավառակի բաժինները:",
+        "options": [
+            "lsblk",
+            "df -h",
+            "du -h",
+            "fdisk -l"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ի՞նչ է `/dev/sda` Linux-ում:",
+        "options": [
+            "Ֆայլերի դիրեկտորիա",
+            "Առաջին SATA սկավառակ",
+            "Համակարգային լոգ",
+            "Կոնֆիգուրացիոն ֆայլ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել նոր բաժին fdisk-ով:",
+        "options": [
+            "fdisk /dev/sda, n",
+            "fdisk /dev/sda, d",
+            "fdisk /dev/sda, w",
+            "fdisk /dev/sda, p"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է filesystem-ը Linux-ում:",
+        "options": [
+            "Ֆայլերի կազմակերպման եղանակ սկավառակի վրա",
+            "Ցանցային պրոտոկոլ",
+            "Պրոցեսների կառավարիչ",
+            "Package manager"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ձևափոխել բաժինը ext4 filesystem-ով:",
+        "options": [
+            "mkfs.ext4 /dev/sda1",
+            "mkfs.ext3 /dev/sda1",
+            "mkfs.ntfs /dev/sda1",
+            "mkfs.fat32 /dev/sda1"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս միացնել բաժինը Linux-ում:",
+        "options": [
+            "mount /dev/sda1 /mnt",
+            "umount /dev/sda1",
+            "fsck /dev/sda1",
+            "mkfs /dev/sda1"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել միացված բաժինները:",
+        "options": [
+            "mount",
+            "umount",
+            "fsck",
+            "mkfs"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է `/etc/fstab` ֆայլը:",
+        "options": [
+            "Հաշվարկային առաջադրանքներ",
+            "Ֆայլային համակարգերի միացման կոնֆիգուրացիա",
+            "Լոգ ֆայլ",
+            "Պրոցեսների ցուցակ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել սկավառակի օգտագործումը:",
+        "options": [
+            "lsblk",
+            "df -h",
+            "du -h",
+            "Both df -h and du -h"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել սկավառակի առողջությունը:",
+        "options": [
+            "fsck /dev/sda1",
+            "mkfs /dev/sda1",
+            "mount /dev/sda1",
+            "umount /dev/sda1"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է LVM-ը Linux-ում:",
+        "options": [
+            "Logical Volume Manager",
+            "File System Manager",
+            "Network Manager",
+            "Process Manager"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել LVM physical volume:",
+        "options": [
+            "pvcreate /dev/sda1",
+            "vgcreate /dev/sda1",
+            "lvcreate /dev/sda1",
+            "mkfs /dev/sda1"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել LVM volume group:",
+        "options": [
+            "pvcreate vgname",
+            "vgcreate vgname /dev/sda1",
+            "lvcreate vgname",
+            "mkfs vgname"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել LVM logical volume:",
+        "options": [
+            "pvcreate lvname",
+            "vgcreate lvname",
+            "lvcreate -L size -n lvname vgname",
+            "mkfs lvname"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս ընդլայնել LVM logical volume-ը:",
+        "options": [
+            "lvextend -L +size /dev/vgname/lvname",
+            "lvcreate -L size",
+            "vgextend /dev/vgname",
+            "pvextend /dev/vgname"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել սկավառակի I/O կատարողականությունը:",
+        "options": [
+            "iostat",
+            "df -h",
+            "du -h",
+            "lsblk"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստեղծել swap բաժին:",
+        "options": [
+            "mkswap /dev/sda1",
+            "mkfs.ext4 /dev/sda1",
+            "mount /dev/sda1",
+            "umount /dev/sda1"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս միացնել swap բաժինը:",
+        "options": [
+            "swapon /dev/sda1",
+            "swapoff /dev/sda1",
+            "mkswap /dev/sda1",
+            "fsck /dev/sda1"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել swap-ի օգտագործումը:",
+        "options": [
+            "free -m",
+            "df -h",
+            "du -h",
+            "lsblk"
+        ],
+        "correctAnswer": 0
+    }
+]

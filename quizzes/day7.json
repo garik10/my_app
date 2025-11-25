@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է TCP/IP մոդելը:",
+        "options": [
+            "Ֆայլային համակարգ",
+            "Ցանցային պրոտոկոլների շերտեր",
+            "Օգտատերերի կառավարում",
+            "Պրոցեսների մոնիտորինգ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ո՞րն է TCP/IP մոդելի Application շերտը:",
+        "options": [
+            "IP, ICMP",
+            "HTTP, FTP, DNS",
+            "TCP, UDP",
+            "Ethernet"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է IP հասցեն:",
+        "options": [
+            "Ֆայլի անուն",
+            "Սարքի յուրահատուկ նույնացուցիչ ցանցում",
+            "Օգտատիրոջ ID",
+            "Պրոցեսի ID"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է subnet mask-ը:",
+        "options": [
+            "Պաշտպանում է ցանցը հարձակումներից",
+            "Սահմանում է ցանցի և host-ի մասերը IP հասցեում",
+            "Կոդավորում է տվյալները",
+            "Հաշվում է պրոցեսները"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է gateway-ը ցանցում:",
+        "options": [
+            "Ֆայլերի պահոց",
+            "Սարք, որը միացնում է տարբեր ցանցեր",
+            "Օգտատերերի խումբ",
+            "Պրոցեսների կառավարիչ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է DNS-ը:",
+        "options": [
+            "Ֆայլային համակարգ",
+            "Domain Name System՝ դոմենի անունները IP-ի վերածելու համար",
+            "Պրոցեսների մոնիտոր",
+            "Package manager"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել ցանցային կոնֆիգուրացիան `ifconfig`-ով:",
+        "options": [
+            "netstat",
+            "ifconfig",
+            "ip addr",
+            "Both ifconfig and ip addr"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ինչպե՞ս օգտագործել `ping` հրամանը:",
+        "options": [
+            "ping -r IP",
+            "ping IP_or_hostname",
+            "ping -l IP",
+            "ping -s IP"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է անում `traceroute` հրամանը:",
+        "options": [
+            "Ստուգում է ֆայլերը",
+            "Հետևում է փաթեթների ճանապարհը",
+            "Հաշվում է պրոցեսները",
+            "Փոխում է IP հասցեն"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է LAN-ը համեմատած WAN-ի հետ:",
+        "options": [
+            "LAN-ը ավելի արագ է",
+            "LAN-ը տեղային ցանց է, WAN-ը՝ լայն ցանց",
+            "WAN-ը միայն անլար է",
+            "LAN-ը միայն սերվերների համար"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել ցանցային ինտերֆեյսները `ip addr`-ով:",
+        "options": [
+            "ip addr add",
+            "ip addr show",
+            "ip addr del",
+            "ip addr config"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է IPv4 հասցեի օրինակ:",
+        "options": [
+            "2001:0db8::1",
+            "192.168.1.1",
+            "localhost",
+            "example.com"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել կապը DNS սերվերի հետ:",
+        "options": [
+            "nslookup DNS_server",
+            "ping DNS_server",
+            "Both nslookup and ping",
+            "traceroute DNS_server"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է DHCP-ն ցանցում:",
+        "options": [
+            "Ֆայլերի փոխանակման պրոտոկոլ",
+            "Դինամիկ կերպով բաշխում է IP հասցեներ",
+            "DNS սերվերի կառավարիչ",
+            "Firewall կարգավորիչ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել ակտիվ ցանցային կապերը:",
+        "options": [
+            "netstat -an",
+            "ifconfig -an",
+            "ip addr -an",
+            "ping -an"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է port-ը ցանցային համատեքստում:",
+        "options": [
+            "Ֆիզիկական միացման կետ",
+            "Վիրտուալ կետ տվյալների փոխանցման համար",
+            "Ֆայլի տիպ",
+            "Պրոցեսի ID"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է TCP պրոտոկոլը համեմատած UDP-ի հետ:",
+        "options": [
+            "TCP-ն ապահովում է հուսալի կապ, UDP-ն՝ արագ",
+            "TCP-ն ավելի դանդաղ է",
+            "UDP-ն օգտագործվում է միայն DNS-ի համար",
+            "TCP-ն միայն ֆայլերի փոխանցման համար"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել բաց պորտերը Linux-ում:",
+        "options": [
+            "netstat -tulnp",
+            "ping -p",
+            "ifconfig -p",
+            "ip addr -p"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է MAC հասցեն:",
+        "options": [
+            "Ցանցային սարքի ֆիզիկական հասցե",
+            "IP հասցե",
+            "DNS սերվերի հասցե",
+            "Gateway-ի հասցե"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս կարգավորել ստատիկ IP հասցե Linux-ում:",
+        "options": [
+            "Խմբագրել /etc/network/interfaces",
+            "ping IP",
+            "netstat IP",
+            "traceroute IP"
+        ],
+        "correctAnswer": 0
+    }
+]

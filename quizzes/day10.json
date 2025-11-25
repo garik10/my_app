@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է cron-ը Linux-ում:",
+        "options": [
+            "Ֆայլերի կառավարիչ",
+            "Ծրագրերի տեղադրման գործիք",
+            "Հաշվարկային առաջադրանքների պլանավորման գործիք",
+            "Ցանցային կոնֆիգուրացիայի գործիք"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս խմբագրել cron առաջադրանքները օգտատիրոջ համար:",
+        "options": [
+            "crontab -e",
+            "cron -l",
+            "crontab -r",
+            "cron -e"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է նշանակում cron-ի `*/5 * * * *` ժամանակացույցը:",
+        "options": [
+            "Ամեն ժամ",
+            "Ամեն 5 րոպե",
+            "Ամեն օր",
+            "Ամեն 5 օր"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Որտե՞ղ են պահվում օգտատիրոջ cron ֆայլերը:",
+        "options": [
+            "/etc/crontab",
+            "/var/spool/cron/crontabs",
+            "/etc/cron.d",
+            "/home/user/cron"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս դիտել օգտատիրոջ cron առաջադրանքները:",
+        "options": [
+            "crontab -l",
+            "crontab -e",
+            "cron -r",
+            "cron -l"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է `/etc/crontab` ֆայլը:",
+        "options": [
+            "Համակարգային cron առաջադրանքների ֆայլ",
+            "Օգտատերերի տվյալներ",
+            "Գաղտնաբառերի ֆայլ",
+            "Լոգ ֆայլ"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ջնջել օգտատիրոջ բոլոր cron առաջադրանքները:",
+        "options": [
+            "crontab -e",
+            "crontab -r",
+            "crontab -l",
+            "cron -d"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է նշանակում cron-ի `0 0 * * *` ժամանակացույցը:",
+        "options": [
+            "Ամեն ժամ",
+            "Ամեն օր կեսգիշերին",
+            "Ամեն րոպե",
+            "Ամեն շաբաթ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս գործարկել սկրիպտ ամեն օր ժամը 3:00-ին:",
+        "options": [
+            "0 3 * * * /script.sh",
+            "*/3 * * * * /script.sh",
+            "0 0 * * * /script.sh",
+            "3 * * * * /script.sh"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է anacron-ը համեմատած cron-ի հետ:",
+        "options": [
+            "Հաշվարկային առաջադրանքներ ոչ մշտական համակարգերի համար",
+            "Ավելի արագ cron",
+            "Ֆայլերի կառավարիչ",
+            "Ցանցային գործիք"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Որտե՞ղ են պահվում anacron-ի առաջադրանքները:",
+        "options": [
+            "/etc/anacrontab",
+            "/etc/crontab",
+            "/var/spool/anacron",
+            "/home/user/anacron"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել cron-ի լոգերը Ubuntu-ում:",
+        "options": [
+            "cat /var/log/syslog",
+            "cat /var/log/cron",
+            "Both cat /var/log/syslog and /var/log/cron",
+            "cat /etc/crontab"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ի՞նչ է նշանակում cron-ի `* * * * 1` ժամանակացույցը:",
+        "options": [
+            "Ամեն օր",
+            "Ամեն երկուշաբթի",
+            "Ամեն ժամ",
+            "Ամեն րոպե"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս գործարկել սկրիպտ ամեն ժամվա սկզբին:",
+        "options": [
+            "0 * * * * /script.sh",
+            "*/1 * * * * /script.sh",
+            "* * * * * /script.sh",
+            "0 0 * * * /script.sh"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է cron.d դիրեկտորիան:",
+        "options": [
+            "Համակարգային cron առաջադրանքների դիրեկտորիա",
+            "Օգտատերերի տվյալներ",
+            "Լոգ ֆայլեր",
+            "Ֆայլերի պահոց"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս սահմանել cron առաջադրանք root օգտատիրոջ համար:",
+        "options": [
+            "sudo crontab -e",
+            "crontab -r",
+            "crontab -l",
+            "cron -e"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է նշանակում cron-ի `0 0 1 * *` ժամանակացույցը:",
+        "options": [
+            "Ամեն օր",
+            "Ամեն ամսվա 1-ին",
+            "Ամեն ժամ",
+            "Ամեն շաբաթ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս վերահսկել cron ծառայությունը:",
+        "options": [
+            "systemctl status cron",
+            "systemctl start cron",
+            "systemctl stop cron",
+            "All of the above"
+        ],
+        "correctAnswer": 3
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել, թե արդյոք cron-ը գործարկված է:",
+        "options": [
+            "systemctl status cron",
+            "crontab -l",
+            "cron -s",
+            "cat /etc/crontab"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս գործարկել սկրիպտ ամեն կիրակի կեսգիշերին:",
+        "options": [
+            "0 0 * * 0 /script.sh",
+            "0 0 * * 1 /script.sh",
+            "* * * * * /script.sh",
+            "0 * * * * /script.sh"
+        ],
+        "correctAnswer": 0
+    }
+]

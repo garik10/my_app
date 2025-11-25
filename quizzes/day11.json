@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Ի՞նչ է log ֆայլը Linux-ում:",
+        "options": [
+            "Համակարգի կամ ծրագրի իրադարձությունների գրանցում",
+            "Ֆայլերի կոմպրեսիայի ֆայլ",
+            "Կոնֆիգուրացիոն ֆայլ",
+            "Ծրագրի սկրիպտ"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Որտե՞ղ են սովորաբար պահվում log ֆայլերը Linux-ում:",
+        "options": [
+            "/etc/logs",
+            "/var/log",
+            "/home/log",
+            "/tmp/log"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ի՞նչ է `/var/log/syslog` կամ `/var/log/messages` ֆայլը:",
+        "options": [
+            "Համակարգային իրադարձությունների լոգ",
+            "Օգտատերերի տվյալներ",
+            "Կոնֆիգուրացիոն ֆայլ",
+            "Պրոցեսների ցուցակ"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս դիտել log ֆայլի վերջին տողերը:",
+        "options": [
+            "cat file.log",
+            "tail file.log",
+            "head file.log",
+            "less file.log"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս դիտել log ֆայլի առաջին տողերը:",
+        "options": [
+            "cat file.log",
+            "tail file.log",
+            "head file.log",
+            "less file.log"
+        ],
+        "correctAnswer": 2
+    },
+    {
+        "question": "Ինչպե՞ս հետևել log ֆայլին իրական ժամանակում:",
+        "options": [
+            "tail -f file.log",
+            "cat file.log",
+            "head file.log",
+            "less file.log"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է logrotate-ը Linux-ում:",
+        "options": [
+            "Լոգ ֆայլերի կառավարման գործիք",
+            "Ֆայլերի կոմպրեսիայի գործիք",
+            "Պրոցեսների մոնիտոր",
+            "Package manager"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Որտե՞ղ է գտնվում logrotate-ի կոնֆիգուրացիոն ֆայլը:",
+        "options": [
+            "/etc/logrotate.conf",
+            "/var/log/logrotate",
+            "/etc/syslog.conf",
+            "/var/spool/logrotate"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել logrotate-ի կարգավորումները:",
+        "options": [
+            "logrotate -d",
+            "logrotate -l",
+            "logrotate -r",
+            "logrotate -e"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է journald-ը Linux-ում:",
+        "options": [
+            "Ֆայլերի կառավարիչ",
+            "Համակարգային լոգերի ծառայություն systemd-ի համար",
+            "Package manager",
+            "Ցանցային գործիք"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս դիտել journald-ի լոգերը:",
+        "options": [
+            "journalctl",
+            "cat /var/log/journal",
+            "tail /var/log/journal",
+            "less /var/log/journal"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս դիտել միայն վերջին boot-ի լոգերը journalctl-ով:",
+        "options": [
+            "journalctl -b",
+            "journalctl -r",
+            "journalctl -f",
+            "journalctl -l"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս դիտել լոգերը կոնկրետ ծառայությունից:",
+        "options": [
+            "journalctl -u service",
+            "journalctl -s service",
+            "journalctl -f service",
+            "journalctl -l service"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս մաքրել journald-ի լոգերը:",
+        "options": [
+            "journalctl --vacuum-size=1M",
+            "journalctl -r",
+            "journalctl -f",
+            "journalctl -l"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ի՞նչ է `/var/log/auth.log` ֆայլը:",
+        "options": [
+            "Համակարգային լոգ",
+            "Ավտորիզացիայի և մուտքի լոգ",
+            "Պրոցեսների լոգ",
+            "Ցանցային լոգ"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս փնտրել կոնկրետ իրադարձություն log ֆայլում `grep`-ով:",
+        "options": [
+            "grep 'pattern' file.log",
+            "cat 'pattern' file.log",
+            "tail 'pattern' file.log",
+            "head 'pattern' file.log"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս սահմանել logrotate-ի կոնֆիգուրացիան:",
+        "options": [
+            "Խմբագրել /etc/logrotate.d/ ֆայլերը",
+            "Խմբագրել /var/log/logrotate",
+            "Խմբագրել /etc/syslog.conf",
+            "Խմբագրել /var/spool/logrotate"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս ստուգել SSH մուտքի փորձերը `/var/log/auth.log`-ում:",
+        "options": [
+            "grep 'sshd' /var/log/auth.log",
+            "cat /var/log/auth.log",
+            "tail /var/log/auth.log",
+            "head /var/log/auth.log"
+        ],
+        "correctAnswer": 0
+    },
+    {
+        "question": "Ինչպե՞ս դիտել լոգերը իրական ժամանակում journalctl-ով:",
+        "options": [
+            "journalctl -r",
+            "journalctl -f",
+            "journalctl -b",
+            "journalctl -l"
+        ],
+        "correctAnswer": 1
+    },
+    {
+        "question": "Ինչպե՞ս սահմանափակել journald-ի լոգերի չափը:",
+        "options": [
+            "Խմբագրել /etc/systemd/journald.conf",
+            "Խմբագրել /var/log/journal",
+            "Խմբագրել /etc/logrotate.conf",
+            "Խմբագրել /etc/syslog.conf"
+        ],
+        "correctAnswer": 0
+    }
+]
